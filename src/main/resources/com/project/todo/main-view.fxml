@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox fx:id="background" prefHeight="712.0" prefWidth="510.0" spacing="20.0" style="-fx-background-color: efefed;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.project.todo.Controller">
+   <HBox fx:id="titleBar" prefHeight="129.0" prefWidth="344.0" style="-fx-background-color: fbb03c;">
+      <children>
+         <HBox prefHeight="129.0" prefWidth="422.0">
+            <children>
+               <Button fx:id="menuButton" mnemonicParsing="false" style="-fx-border-color: transparent; -fx-background-color: transparent;">
+                  <HBox.margin>
+                     <Insets right="50.0" top="30.0" />
+                  </HBox.margin>
+               </Button>
+               <Label text="Task List" textFill="#fffff4">
+                  <font>
+                     <Font name="Arial Bold" size="30.0" />
+                  </font>
+                  <HBox.margin>
+                     <Insets right="90.0" top="43.0" />
+                  </HBox.margin>
+               </Label>
+            </children>
+         </HBox>
+         <Button fx:id="minimalizeButton" mnemonicParsing="false" onAction="#onminimalizeButtonClick" style="-fx-background-color: transparent; -fx-border-color: transparent;" />
+         <Button fx:id="exitButton" mnemonicParsing="false" onAction="#onExitButtonClick" style="-fx-background-color: transparent; -fx-border-color: transparent;" />
+      </children>
+      <VBox.margin>
+         <Insets />
+      </VBox.margin>
+   </HBox>
+</VBox>
